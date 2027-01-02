@@ -55,6 +55,7 @@ h1, h2, h3 { font-family: var(--heading); font-weight: 500; line-height: 1.15; }
 .sources p { margin: 0; }
 .sources .sources-note { margin-top: 4px; }
 .sources a { color: inherit; }
+.made { margin: 14px 0 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
 .unreviewed { margin: 28px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.5; color: var(--muted); }
 .article p.body { margin: 0 0 18px; }
 .share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 28px 0 0; font-size: 15px; line-height: 1.4; }
